@@ -28,9 +28,11 @@ This solution requires:
 
 8. Unlock your wallet for 1 minute by running: `hsw-cli unlock --id={walletid} --api-key={API_KEY} {password} 60000`
 
-9. Transfer 0.01 HNS to each of the empty outputs by running: `hsw-rpc sendmany {walletid} `cat {NEW_DIRECTORY}/empty-outputs.json` --api-key={API_KEY}`
+9. Edit `{NEW_DIRECTORY}/empty-outputs.json` and add the amount of HNS you want to transfer next to each address. We recommend using an amount as high as possible (your balance divided by total number of empty outputs).
 
-10. Wait for the tx to be mined (~15 minutes)
+10. Transfer HNS to each of the empty outputs by running: `hsw-rpc sendmany {walletid} `cat {NEW_DIRECTORY}/empty-outputs.json` --api-key={API_KEY}`. 
+
+11. Wait for the tx to be mined (~15 minutes)
 
 # After the fix
 You wallet should be fixed and importable again after the steps above. Since the account depth indices are out of order, your wallet will need more than one `rescan` in order to capture all transactions next time your import. We recommend backing up your wallet, and then use the `Deep Clean + Rescan` function to make sure your walletdb state is cleared every time.
