@@ -25,4 +25,4 @@ This solution requires:
 6. **Your wallet should now be restored after rescan is done - you will need to perform this after every import.**
 
 # After the fix
-You wallet should be functional again after the steps above. We recommend transferring your balance and names to a wallet after this fix is applied.
+You wallet should be functional again after the steps above. We recommend transferring your balance and names to a new wallet after this fix is applied.
