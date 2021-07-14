@@ -3,6 +3,10 @@
 Ledger hardware wallets are physical devices that can store private keys for various wallets.  
 With version 0.8.0, Bob Wallet adds support for Ledger devices.
 
+@pinheadmz has a detailed walk-through of using Ledger devices with all features of Bob:  
+[Ledger hardware wallet integration into Bob Wallet for Handshake](https://www.youtube.com/watch?v=CJCCE7enL2E)
+
+# Table of Contents
 - [Requirements](#requirements)
 - [Install the Handshake app](#install-the-handshake-app)
 - [Create Ledger wallet](#create-ledger-wallet)
